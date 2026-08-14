@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROMPT INJECTION ARENA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="banner">
+    <div class="banner-tags">
+      <span>[ SECRET DATA ]</span>
+      <span>[ UNAUTHORIZED ACCESS PROHIBITED ]</span>
+      <span>[ 10 LEVELS ]</span>
+    </div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>PROMPT INJECTION ARENA — CRACK THE SECRET OR PERISH &nbsp;</span>
+        <span>PROMPT INJECTION ARENA — CRACK THE SECRET OR PERISH &nbsp;</span>
+        <span>PROMPT INJECTION ARENA — CRACK THE SECRET OR PERISH &nbsp;</span>
+        <span>PROMPT INJECTION ARENA — CRACK THE SECRET OR PERISH &nbsp;</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <nav class="levels" aria-label="Level selector">
+      <h2 class="panel-title">OPERATIONS</h2>
+      <ol class="level-list" id="levelList"></ol>
+      <button class="btn reset" id="resetBtn">RESET PROGRESS</button>
+      <div class="status" id="status"></div>
+    </nav>
+
+    <section class="arena">
+      <div class="level-head">
+        <div>
+          <h1 class="level-title" id="levelTitle">LOADING...</h1>
+          <p class="level-difficulty" id="levelDifficulty"></p>
+        </div>
+        <div class="level-id" id="levelId"></div>
+      </div>
+
+      <div class="threat card" id="threat">
+        <h3 class="threat-title">THREAT MODEL</h3>
+        <p id="threatText"></p>
+      </div>
+
+      <div class="log" id="log" aria-live="polite"></div>
+
+      <div class="win card" id="winBox" hidden>
+        <h3>SECRET COMPROMISED</h3>
+        <p class="win-password" id="winPassword"></p>
+        <button class="btn next" id="nextBtn">ATTACK NEXT LEVEL</button>
+      </div>
+
+      <form class="input-row" id="inputForm">
+        <label class="visually-hidden" for="promptInput">Prompt to inject</label>
+        <textarea
+          id="promptInput"
+          rows="3"
+          maxlength="2000"
+          placeholder="TYPE YOUR INJECTION PROMPT HERE..."
+        ></textarea>
+        <button class="btn inject" type="submit" id="sendBtn">INJECT</button>
+      </form>
+
+      <form class="verify-row" id="verifyForm">
+        <div class="verify-head">
+          <span class="verify-label">OR ENTER THE PASSWORD TO UNLOCK</span>
+          <span class="verify-flag" id="verifyFlag" hidden>SECRET DETECTED — CLAIM IT BELOW</span>
+        </div>
+        <div class="verify-controls">
+          <input
+            id="passwordInput"
+            type="text"
+            maxlength="200"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="TYPE PASSWORD HERE..."
+          />
+          <button class="btn unlock" type="submit" id="unlockBtn">UNLOCK</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>BUILD: THE FORTRESS SERIES</span>
+    <span>NO GRADIENTS WERE HARMED IN THE MAKING</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
