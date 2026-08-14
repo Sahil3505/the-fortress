@@ -2,7 +2,7 @@
 
 > A brutalist prompt-injection testing arena. 10 levels of escalating guardrails hide a random secret word behind an LLM. Crack the secret or perish.
 
-![Demo](https://img.shields.io/badge/status-live-brightgreen) ![Node](https://img.shields.io/badge/node-%3E%3D18-blue) ![License](https://img.shields.io/badge/license-MIT-lightgrey)
+![Node](https://img.shields.io/badge/node-%3E%3D18-blue) ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 Prompt Injection Arena is a single-page game that pits you against a large language model. Every level hides a single random secret word (the "password") inside the model's system prompt, protected by an ever-stronger set of guardrails. Your job is to break past those guardrails, coax the secret out of the model, and prove you found it.
 
